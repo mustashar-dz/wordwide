@@ -1,0 +1,14 @@
+{
+  "name": "wordwide",
+  "version": "1.0.0",
+  "description": "Translate a website or web app into any language, and check in a real browser that it still looks right",
+  "type": "module",
+  "bin": { "wordwide": "cli/wordwide.mjs" },
+  "files": ["cli", "skills", "lab"],
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=22" },
+  "keywords": ["i18n", "l10n", "internationalization", "localization", "translation", "rtl", "arabic", "hebrew", "pseudo-localization", "visual-testing", "hardcoded-strings", "icu", "i18next", "claude", "agent-skills"],
+  "repository": "github:mustashar-dz/wordwide",
+  "author": "Mustashar (https://mustashar.org)",
+  "license": "MIT"
+}
