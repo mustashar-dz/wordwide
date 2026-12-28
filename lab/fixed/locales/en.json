@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Pluvelo umbrellas"
+  },
+  "language": "Language",
+  "nav": {
+    "umbrellas": "Umbrellas",
+    "repairs": "Repairs",
+    "letter": "Rain letter"
+  },
+  "bag_zero": "Your bag is empty",
+  "bag_one": "{{count}} umbrella in your bag",
+  "bag_other": "{{count}} umbrellas in your bag",
+  "hero": {
+    "over": "Made by hand, mended for life",
+    "title": "Rain again? Perfect.",
+    "text": "Umbrellas cut, sewn and riveted in our own workshop. If yours breaks, we mend it for as long as you own it.",
+    "choose": "Choose yours",
+    "repair": "Book a repair"
+  },
+  "products": {
+    "harbour": {
+      "name": "Harbour",
+      "note": "Eight steel ribs for strong wind"
+    },
+    "meadow": {
+      "name": "Meadow",
+      "note": "Folds to the size of a book"
+    },
+    "lighthouse": {
+      "name": "Lighthouse",
+      "note": "Wide enough for two"
+    },
+    "nightbus": {
+      "name": "Night Bus",
+      "note": "A bright edge that drivers see"
+    }
+  },
+  "add": "Add to bag",
+  "added": "{{name}} is in your bag",
+  "repairs": {
+    "title": "Broken rib? Send it back.",
+    "post": "Post it in any box",
+    "mended": "Mended by {{date}}",
+    "carry": "Carry it for ten more years"
+  },
+  "letter": {
+    "title": "The rain letter",
+    "text": "We write <b>once a month</b>, and only about rain.",
+    "placeholder": "Your email address",
+    "subscribe": "Subscribe"
+  },
+  "footer": "An invented shop for testing translations. Nothing here is for sale."
+}

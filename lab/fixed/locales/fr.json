@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Parapluies Pluvelo"
+  },
+  "language": "Langue",
+  "nav": {
+    "umbrellas": "Parapluies",
+    "repairs": "Réparation",
+    "letter": "Lettre de pluie"
+  },
+  "bag_zero": "Votre panier est vide",
+  "bag_one": "{{count}} parapluie dans le panier",
+  "bag_other": "{{count}} parapluies dans le panier",
+  "hero": {
+    "over": "Faits main, réparés à vie",
+    "title": "Encore la pluie ? Parfait.",
+    "text": "Des parapluies coupés, cousus et rivetés dans notre atelier. Si le vôtre casse, nous le réparons aussi longtemps que vous le gardez.",
+    "choose": "Choisir le vôtre",
+    "repair": "Demander une réparation"
+  },
+  "products": {
+    "harbour": {
+      "name": "Le Port",
+      "note": "Huit baleines en acier contre le vent"
+    },
+    "meadow": {
+      "name": "La Prairie",
+      "note": "Plié, il a la taille d’un livre"
+    },
+    "lighthouse": {
+      "name": "Le Phare",
+      "note": "Assez large pour deux"
+    },
+    "nightbus": {
+      "name": "Bus de nuit",
+      "note": "Un bord clair que les conducteurs voient"
+    }
+  },
+  "add": "Ajouter au panier",
+  "added": "« {{name}} » est dans le panier",
+  "repairs": {
+    "title": "Une baleine cassée ? Renvoyez-le-nous.",
+    "post": "Dans n’importe quel carton",
+    "mended": "Réparé avant le {{date}}",
+    "carry": "Gardez-le dix ans de plus"
+  },
+  "letter": {
+    "title": "La lettre de pluie",
+    "text": "Nous écrivons <b>une fois par mois</b>, et seulement sur la pluie.",
+    "placeholder": "Votre adresse e-mail",
+    "subscribe": "S’abonner"
+  },
+  "footer": "Une boutique inventée pour tester des traductions. Rien n’est à vendre."
+}

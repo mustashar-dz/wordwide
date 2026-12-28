@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Pluvelo Regenschirme"
+  },
+  "language": "Sprache",
+  "nav": {
+    "umbrellas": "Schirme",
+    "repairs": "Reparatur",
+    "letter": "Regenbrief"
+  },
+  "bag_zero": "Ihr Warenkorb ist leer",
+  "bag_one": "{{count}} Schirm im Warenkorb",
+  "bag_other": "{{count}} Schirme im Warenkorb",
+  "hero": {
+    "over": "Von Hand gemacht, ein Leben lang repariert",
+    "title": "Regenschirm­wetter? Perfekt.",
+    "text": "Regenschirme, in der eigenen Werkstatt zugeschnitten, genäht und vernietet. Geht Ihrer kaputt, reparieren wir ihn, solange er Ihnen gehört.",
+    "choose": "Jetzt Schirm aussuchen",
+    "repair": "Reparatur anmelden"
+  },
+  "products": {
+    "harbour": {
+      "name": "Hafen",
+      "note": "Acht Stahlstreben für starken Wind"
+    },
+    "meadow": {
+      "name": "Wiese",
+      "note": "Gefaltet so groß wie ein Buch"
+    },
+    "lighthouse": {
+      "name": "Leuchtturm",
+      "note": "Breit genug für zwei"
+    },
+    "nightbus": {
+      "name": "Nachtbus",
+      "note": "Ein heller Rand, den Fahrer sehen"
+    }
+  },
+  "add": "In den Warenkorb",
+  "added": "„{{name}}“ liegt im Warenkorb",
+  "repairs": {
+    "title": "Strebe gebrochen? Schicken Sie ihn uns.",
+    "post": "In jedem Karton einsenden",
+    "mended": "Repariert bis zum {{date}}",
+    "carry": "Weitere zehn Jahre benutzen"
+  },
+  "letter": {
+    "title": "Der Regenbrief",
+    "text": "Wir schreiben <b>einmal im Monat</b>, und nur über Regen.",
+    "placeholder": "Ihre E-Mail-Adresse",
+    "subscribe": "Abonnieren"
+  },
+  "footer": "Ein erfundener Laden zum Testen von Übersetzungen. Hier wird nichts verkauft."
+}
