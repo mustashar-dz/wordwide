@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">Pluvelo umbrellas</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#" translate="no"><svg data-umbrella="ink white violet" aria-hidden="true"></svg>Pluvelo</a>
+  <nav>
+    <a href="#umbrellas" data-i18n="nav.umbrellas"></a>
+    <a href="#repairs" data-i18n="nav.repairs"></a>
+    <a href="#letter" data-i18n="nav.letter"></a>
+  </nav>
+  <div class="langs" role="group" translate="no"></div>
+  <p class="bag" id="bag" aria-live="polite"></p>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="words">
+      <p class="over" data-i18n="hero.over"></p>
+      <h1 data-i18n="hero.title"></h1>
+      <p class="lead" data-i18n="hero.text"></p>
+      <div class="acts">
+        <a class="btn full" href="#umbrellas" data-i18n="hero.choose"></a>
+        <a class="btn line" href="#repairs" data-i18n="hero.repair"></a>
+      </div>
+    </div>
+    <svg class="big" data-umbrella="ink white violet" aria-hidden="true"></svg>
+  </section>
+
+  <section class="tiles" id="umbrellas"></section>
+
+  <section class="repairs" id="repairs">
+    <h2 data-i18n="repairs.title"></h2>
+    <ol>
+      <li data-i18n="repairs.post"></li>
+      <li id="mended"></li>
+      <li data-i18n="repairs.carry"></li>
+    </ol>
+  </section>
+
+  <section class="letter" id="letter">
+    <h2 data-i18n="letter.title"></h2>
+    <p data-i18n="letter.text"></p>
+    <form>
+      <input type="email" autocomplete="off" data-i18n-placeholder="letter.placeholder" data-i18n-aria-label="letter.placeholder">
+      <button type="button" data-i18n="letter.subscribe"></button>
+    </form>
+  </section>
+</main>
+
+<footer data-i18n="footer"></footer>
+<p class="toast" id="toast" role="status"></p>
+
+<script src="umbrella.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
