@@ -1,0 +1,6 @@
+{
+  "name": "mustashar-wordwide",
+  "description": "Localization tools from Mustashar",
+  "owner": { "name": "Mustashar", "url": "https://mustashar.org" },
+  "plugins": [{ "name": "wordwide", "source": "./", "description": "Translate a website or web app into any language, and prove that it still looks right" }]
+}

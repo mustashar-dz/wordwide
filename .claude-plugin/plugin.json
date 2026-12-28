@@ -1,0 +1,9 @@
+{
+  "name": "wordwide",
+  "version": "1.0.0",
+  "description": "Localization for websites and web apps: finds hardcoded text and code that breaks in other languages, checks translation files, tests right-to-left layouts, and looks at every language in a real browser",
+  "author": { "name": "Mustashar", "url": "https://mustashar.org" },
+  "homepage": "https://github.com/mustashar-dz/wordwide",
+  "license": "MIT",
+  "keywords": ["i18n", "l10n", "localization", "internationalization", "translation", "rtl", "arabic", "visual-testing"]
+}
